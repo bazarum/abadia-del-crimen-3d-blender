@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La abadía en 3D</title>
+<style>
+:root{color-scheme:dark;--fondo:#0b0908;--panel:#181310;--linea:#3b2c22;--rosa:#e6c6ba;--oro:#e8c64a;--rojo:#a3281c;--tinta:#f3e8df;--suave:#b7a497}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{background:var(--fondo);color:var(--tinta);font:14px/1.4 "Avenir Next","Segoe UI",system-ui,sans-serif;display:grid;grid-template:auto 1fr/220px 1fr 264px;overflow:hidden}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 12px;border-bottom:2px solid var(--oro);background:var(--panel)}
+h1{font:700 20px/1 "Luminari","Old English Text MT",Palatino,serif;margin:0 14px 0 0;color:var(--rosa);white-space:nowrap}
+button,select,input{font:inherit;color:inherit}
+button,select{background:#261d18;border:1px solid var(--linea);border-radius:4px;padding:6px 10px;cursor:pointer;min-height:32px}
+button:hover,select:hover{border-color:var(--oro)}button[aria-pressed=true]{background:var(--oro);color:#1a1206;border-color:var(--oro)}
+button:disabled{opacity:.4;cursor:default}:focus-visible{outline:2px solid var(--oro);outline-offset:1px}
+.sep{width:1px;height:22px;background:var(--linea);margin:0 4px}.empuja{margin-left:auto}
+aside{overflow:auto;background:var(--panel);padding:10px}#izq{border-right:1px solid var(--linea)}#der{border-left:1px solid var(--linea)}
+#lista{display:grid;gap:6px;margin-top:8px}#lista summary{cursor:pointer;font-weight:600;color:var(--rosa);padding:6px 2px}#lista details{display:block}#lista details button{width:100%;margin-bottom:6px}#lista button{display:grid;grid-template-columns:72px 1fr;gap:8px;align-items:center;text-align:left;padding:4px}
+#lista i{height:45px;border:1px dashed var(--suave);border-radius:2px}#lista img{width:72px;height:45px;object-fit:cover;image-rendering:pixelated;border-radius:2px}
+#vista{position:relative;overflow:hidden}#vista canvas{display:block;position:absolute;inset:0}
+#captura{position:absolute;pointer-events:none;image-rendering:pixelated;display:none;z-index:2}
+#pie{position:absolute;z-index:3;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;pointer-events:none}
+#pie>*{pointer-events:auto}#pie label{background:var(--panel);border:1px solid var(--linea);border-radius:4px;padding:5px 10px;display:flex;gap:8px;align-items:center;min-height:32px}
+#aviso{position:absolute;z-index:4;top:12px;left:50%;transform:translateX(-50%);background:var(--rojo);padding:7px 14px;border-radius:4px;opacity:0;transition:opacity .2s;pointer-events:none}#aviso.si{opacity:1}
+h2{font-size:15px;margin:4px 0 10px}#der p{color:var(--suave);margin:6px 0}.campo{display:grid;grid-template-columns:92px 1fr;gap:8px;align-items:center;margin-bottom:6px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.campo input:not([type=color]):not([type=checkbox]){width:100%;background:#0f0b09;border:1px solid var(--linea);border-radius:4px;padding:5px 6px;min-height:32px}
+.campo select{width:100%}.campo input[type=color]{width:100%;height:32px;padding:2px;background:#0f0b09;border:1px solid var(--linea);border-radius:4px}.fila{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+input[type=range],input[type=checkbox]{accent-color:var(--oro)}
+@media(max-width:900px){body{grid-template:auto 1fr 34vh/1fr 1fr}#vista{grid-column:1/-1;grid-row:2}#izq{grid-row:3}#der{grid-row:3}}
+</style></head><body>
+<header><h1>La abadía en 3D</h1>
+<button data-modo="translate" title="Tecla M">Mover</button><button data-modo="rotate" title="Tecla R">Girar</button><button data-modo="scale" title="Tecla E">Escalar</button>
+<button id="iman" aria-pressed="true" title="Encaja a media casilla y 15°">Imán</button><span class="sep"></span>
+<select id="nuevo" aria-label="Añadir pieza"><option value="">Añadir pieza…</option></select><span class="sep"></span>
+<button id="deshacer" title="Cmd/Ctrl+Z">Deshacer</button><button id="rehacer" title="Mayús+Cmd/Ctrl+Z">Rehacer</button>
+<span class="empuja"></span><button id="abrir">Abrir</button><button id="guardar">Guardar escena</button><button id="glb">Exportar GLB</button><input type="file" id="fichero" accept=".json,application/json" hidden></header>
+<aside id="izq"><button id="todo" style="width:100%">Ver el plano entero</button><div id="lista"></div></aside>
+<main id="vista"><img id="captura" alt=""><div id="aviso" role="status"></div>
+<div id="pie"><button id="iso">Vista del juego</button><label>Captura encima <input type="range" id="opacidad" min="0" max="100" value="0"></label><label><input type="checkbox" data-planta="0" checked> Planta baja</label><label><input type="checkbox" data-planta="1" checked> Scriptorium</label><label><input type="checkbox" data-planta="2" checked> Biblioteca</label><label>Separar plantas <input type="range" id="hueco" min="0" max="40" step="1" value="0"></label><label><input type="checkbox" id="aislar"> Solo esta estancia</label><label><input type="checkbox" id="monjes" checked> Monjes</label><label><input type="checkbox" id="sombras"> Sombras</label></div></main>
+<aside id="der"></aside>
+<script type="module">/*CODIGO*/</script></body></html>

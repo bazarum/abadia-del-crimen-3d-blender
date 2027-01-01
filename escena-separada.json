@@ -1,0 +1,5663 @@
+{
+ "v": 1,
+ "estancias": [
+  {
+   "id": 0,
+   "cap": 1,
+   "nombre": "Puerta de la muralla",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "ry": 0
+  },
+  {
+   "id": 1,
+   "cap": 3,
+   "nombre": "Patio de las columnas",
+   "p": [
+    46,
+    0,
+    0
+   ],
+   "ry": 0
+  },
+  {
+   "id": 2,
+   "cap": 5,
+   "nombre": "Escalinata de la iglesia",
+   "p": [
+    92,
+    0,
+    0
+   ],
+   "ry": 0
+  },
+  {
+   "id": 3,
+   "cap": 6,
+   "nombre": "Galería junto a la iglesia",
+   "p": [
+    138,
+    0,
+    0
+   ],
+   "ry": 0
+  },
+  {
+   "id": 4,
+   "cap": 7,
+   "nombre": "Logia de las cinco columnas",
+   "p": [
+    184,
+    0,
+    0
+   ],
+   "ry": 0
+  },
+  {
+   "id": 5,
+   "cap": 9,
+   "nombre": "Paso cubierto y arcada",
+   "p": [
+    0,
+    0,
+    46
+   ],
+   "ry": 0
+  },
+  {
+   "id": 6,
+   "cap": 10,
+   "nombre": "Claustro, esquina de entrada",
+   "p": [
+    46,
+    0,
+    46
+   ],
+   "ry": 0
+  },
+  {
+   "id": 7,
+   "cap": 12,
+   "nombre": "Claustro, segunda esquina",
+   "p": [
+    92,
+    0,
+    46
+   ],
+   "ry": 0
+  },
+  {
+   "id": 8,
+   "cap": 14,
+   "nombre": "Pabellón del claustro",
+   "p": [
+    138,
+    0,
+    46
+   ],
+   "ry": 0
+  },
+  {
+   "id": 9,
+   "cap": 15,
+   "nombre": "Claustro sobre la muralla",
+   "p": [
+    184,
+    0,
+    46
+   ],
+   "ry": 0
+  },
+  {
+   "id": 10,
+   "cap": 16,
+   "nombre": "Salida del claustro",
+   "p": [
+    0,
+    0,
+    92
+   ],
+   "ry": 0
+  },
+  {
+   "id": 11,
+   "cap": 18,
+   "nombre": "Plaza de los soportales",
+   "p": [
+    46,
+    0,
+    92
+   ],
+   "ry": 0
+  },
+  {
+   "id": 12,
+   "cap": 19,
+   "nombre": "Sala de los arcos",
+   "p": [
+    92,
+    0,
+    92
+   ],
+   "ry": 0
+  }
+ ],
+ "objs": [
+  {
+   "id": "o1",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Terraza",
+   "p": [
+    1,
+    -5.613,
+    3.5
+   ],
+   "ry": 0,
+   "w": 16,
+   "d": 11,
+   "h": 5.613,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o2",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Paso de la puerta",
+   "p": [
+    2,
+    -0.51,
+    -4.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 5,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o3",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Camino",
+   "p": [
+    1,
+    -0.51,
+    -15.5
+   ],
+   "ry": 0,
+   "w": 16,
+   "d": 17,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o4",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Adarve",
+   "p": [
+    -12.5,
+    -3.113,
+    8
+   ],
+   "ry": 0,
+   "w": 11,
+   "d": 10,
+   "h": 3.062,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o5",
+   "r": 0,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    2,
+    -3.674,
+    13
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 8,
+   "h": 3.674,
+   "pasos": 8
+  },
+  {
+   "id": "o6",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Rellano",
+   "p": [
+    -5,
+    -5.613,
+    9.5
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 1,
+   "h": 5.613,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o7",
+   "r": 0,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -3,
+    0,
+    8
+   ],
+   "ry": 0,
+   "h": 2.756,
+   "w": 1.1
+  },
+  {
+   "id": "o8",
+   "r": 0,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -3,
+    0,
+    6
+   ],
+   "ry": 0,
+   "h": 2.756,
+   "w": 1.1
+  },
+  {
+   "id": "o9",
+   "r": 0,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    7,
+    0,
+    8
+   ],
+   "ry": 0,
+   "h": 2.756,
+   "w": 1.1
+  },
+  {
+   "id": "o10",
+   "r": 0,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    7,
+    0,
+    6
+   ],
+   "ry": 0,
+   "h": 2.756,
+   "w": 1.1
+  },
+  {
+   "id": "o11",
+   "r": 0,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    9,
+    0,
+    3
+   ],
+   "ry": 90,
+   "w": 12,
+   "h": 1.225
+  },
+  {
+   "id": "o12",
+   "r": 0,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    8,
+    0,
+    9
+   ],
+   "ry": 0,
+   "w": 2,
+   "h": 1.225
+  },
+  {
+   "id": "o13",
+   "r": 0,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    7,
+    0,
+    12.5
+   ],
+   "ry": 90,
+   "w": 7,
+   "h": 1.225
+  },
+  {
+   "id": "o14",
+   "r": 0,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -7,
+    0,
+    7
+   ],
+   "ry": 90,
+   "w": 8,
+   "h": 1.225
+  },
+  {
+   "id": "o15",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Torre de la puerta",
+   "p": [
+    -11,
+    0,
+    0
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 6,
+   "h": 10.206,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    2.449,
+    4.797,
+    7.655
+   ]
+  },
+  {
+   "id": "o16",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Jamba izquierda",
+   "p": [
+    -4.5,
+    0,
+    -4.5
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 5,
+   "h": 8.777,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o17",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Jamba derecha",
+   "p": [
+    6.5,
+    0,
+    -4.5
+   ],
+   "ry": 0,
+   "w": 1,
+   "d": 5,
+   "h": 7.553,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o18",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Dintel",
+   "p": [
+    2,
+    7.553,
+    -4.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 5,
+   "h": 1.327,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o19",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Muralla",
+   "p": [
+    13.5,
+    -5.613,
+    -5
+   ],
+   "ry": 0,
+   "w": 9,
+   "d": 4,
+   "h": 8.675,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    4.082,
+    7.655
+   ]
+  },
+  {
+   "id": "o20",
+   "r": 0,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    9,
+    3.062,
+    -7
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 4,
+   "h": 3.062,
+   "muro": "chico"
+  },
+  {
+   "id": "o21",
+   "r": 0,
+   "t": "bloque",
+   "nombre": "Cobertizo",
+   "p": [
+    10,
+    -5.613,
+    0
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 6,
+   "h": 4.082,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o22",
+   "r": 0,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    -0.062,
+    0,
+    -2.687
+   ],
+   "ry": 135,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o23",
+   "r": 0,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    2.188,
+    0,
+    -3.437
+   ],
+   "ry": 135,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o24",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Patio",
+   "p": [
+    -2.5,
+    -3.572,
+    1.5
+   ],
+   "ry": 0,
+   "w": 13,
+   "d": 21,
+   "h": 3.572,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o25",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Embaldosado",
+   "p": [
+    2,
+    -3.521,
+    1
+   ],
+   "ry": 0,
+   "w": 16,
+   "d": 8,
+   "h": 3.572,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o26",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Salida",
+   "p": [
+    7,
+    -3.572,
+    5.5
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 1,
+   "h": 3.572,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o27",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Corredor",
+   "p": [
+    -13.5,
+    -0.51,
+    0
+   ],
+   "ry": 0,
+   "w": 9,
+   "d": 12,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o28",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Calle norte",
+   "p": [
+    -14.5,
+    -0.561,
+    -13
+   ],
+   "ry": 0,
+   "w": 11,
+   "d": 14,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o29",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Calle este",
+   "p": [
+    9,
+    -4.082,
+    -13.5
+   ],
+   "ry": 0,
+   "w": 18,
+   "d": 9,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o30",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -5,
+    0,
+    10
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o31",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -5,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o32",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -3,
+    0,
+    10
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o33",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -3,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o34",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -1,
+    0,
+    10
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o35",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -1,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o36",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    1,
+    0,
+    10
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o37",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    1,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o38",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    3,
+    0,
+    10
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o39",
+   "r": 1,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    3,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o40",
+   "r": 1,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -1.5,
+    0,
+    12
+   ],
+   "ry": 0,
+   "w": 11,
+   "h": 1.225
+  },
+  {
+   "id": "o41",
+   "r": 1,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    4,
+    0,
+    9
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 1.225
+  },
+  {
+   "id": "o42",
+   "r": 1,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    6.5,
+    0,
+    6
+   ],
+   "ry": 0,
+   "w": 5,
+   "h": 1.225
+  },
+  {
+   "id": "o43",
+   "r": 1,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -1,
+    0,
+    -9
+   ],
+   "ry": 0,
+   "w": 10,
+   "h": 1.225
+  },
+  {
+   "id": "o44",
+   "r": 1,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    4,
+    0,
+    -6
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 1.225
+  },
+  {
+   "id": "o45",
+   "r": 1,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    6.5,
+    0,
+    -3
+   ],
+   "ry": 0,
+   "w": 5,
+   "h": 1.225
+  },
+  {
+   "id": "o46",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    9.5,
+    -3.062,
+    5.5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.287,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    3.776
+   ]
+  },
+  {
+   "id": "o47",
+   "r": 1,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    9.5,
+    1.225,
+    5.5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 2.143,
+   "muro": "chico"
+  },
+  {
+   "id": "o48",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    9.5,
+    -3.062,
+    -4
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.287,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    3.776
+   ]
+  },
+  {
+   "id": "o49",
+   "r": 1,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    9.5,
+    1.225,
+    -4
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 2.143,
+   "muro": "chico"
+  },
+  {
+   "id": "o50",
+   "r": 1,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    11,
+    -0.816,
+    1
+   ],
+   "ry": 90,
+   "w": 8,
+   "d": 2,
+   "h": 0.816,
+   "pasos": 2
+  },
+  {
+   "id": "o51",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Damero bajo",
+   "p": [
+    15,
+    -1.327,
+    1
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 18,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o52",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Torre norte",
+   "p": [
+    -9,
+    0,
+    -7.5
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 9,
+   "h": 7.655,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o53",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Torre oeste",
+   "p": [
+    -10,
+    0,
+    10.5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 9,
+   "h": 7.655,
+   "muro": "grande",
+   "techo": "teja"
+  },
+  {
+   "id": "o54",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Ala con ventanas",
+   "p": [
+    -5,
+    0,
+    -14
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 8,
+   "h": 7.144,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    5.103
+   ]
+  },
+  {
+   "id": "o55",
+   "r": 1,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    0.06,
+    1.021,
+    -12
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 1.837,
+   "gotica": false
+  },
+  {
+   "id": "o56",
+   "r": 1,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    0.06,
+    1.021,
+    -14
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 1.837,
+   "gotica": false
+  },
+  {
+   "id": "o57",
+   "r": 1,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    0.06,
+    1.021,
+    -16
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 1.837,
+   "gotica": false
+  },
+  {
+   "id": "o58",
+   "r": 1,
+   "t": "bloque",
+   "nombre": "Cobertizo",
+   "p": [
+    -3,
+    -4.082,
+    13
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 2,
+   "h": 3.47,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o59",
+   "r": 1,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    4.875,
+    0,
+    2.125
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o60",
+   "r": 1,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    4.188,
+    0,
+    0.313
+   ],
+   "ry": 90,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o61",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Atrio",
+   "p": [
+    0,
+    -1.225,
+    -5.75
+   ],
+   "ry": 0,
+   "w": 17,
+   "d": 12.5,
+   "h": 1.225,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o62",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Atrio delantero",
+   "p": [
+    0,
+    -1.225,
+    3.25
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 5.5,
+   "h": 1.225,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o63",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Umbral",
+   "p": [
+    0,
+    -1.174,
+    -9
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 10,
+   "h": 1.225,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o64",
+   "r": 2,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    0,
+    -1.225,
+    7.5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 3,
+   "h": 1.225,
+   "pasos": 3
+  },
+  {
+   "id": "o65",
+   "r": 2,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    6.5,
+    -1.225,
+    3.25
+   ],
+   "ry": 90,
+   "w": 5.5,
+   "d": 3,
+   "h": 1.225,
+   "pasos": 3
+  },
+  {
+   "id": "o66",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Plaza baja",
+   "p": [
+    0,
+    -1.735,
+    13.5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 9,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o67",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Calle derecha",
+   "p": [
+    13,
+    -2.756,
+    1.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 11,
+   "h": 1.531,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o68",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Calle izquierda",
+   "p": [
+    -14.25,
+    -2.756,
+    -4.5
+   ],
+   "ry": 0,
+   "w": 11.5,
+   "d": 23,
+   "h": 1.531,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o69",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Escalón",
+   "p": [
+    -6.75,
+    -2.756,
+    4.75
+   ],
+   "ry": 0,
+   "w": 3.5,
+   "d": 8.5,
+   "h": 1.531,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o70",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    5,
+    -3.062,
+    7
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.287,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    3.776
+   ]
+  },
+  {
+   "id": "o71",
+   "r": 2,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    5,
+    1.225,
+    7
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 2.143,
+   "muro": "chico"
+  },
+  {
+   "id": "o72",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -5,
+    -3.062,
+    7
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.287,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    3.776
+   ]
+  },
+  {
+   "id": "o73",
+   "r": 2,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    -5,
+    1.225,
+    7
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 2.143,
+   "muro": "chico"
+  },
+  {
+   "id": "o74",
+   "r": 2,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    6.75,
+    0,
+    0.5
+   ],
+   "ry": 0,
+   "w": 3.5,
+   "h": 1.225
+  },
+  {
+   "id": "o75",
+   "r": 2,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    8.5,
+    0,
+    -1.5
+   ],
+   "ry": 90,
+   "w": 4,
+   "h": 1.225
+  },
+  {
+   "id": "o76",
+   "r": 2,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -6.25,
+    0,
+    0.5
+   ],
+   "ry": 0,
+   "w": 4.5,
+   "h": 1.225
+  },
+  {
+   "id": "o77",
+   "r": 2,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -8.5,
+    0,
+    -1.75
+   ],
+   "ry": 90,
+   "w": 4.5,
+   "h": 1.225
+  },
+  {
+   "id": "o78",
+   "r": 2,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    12,
+    -1.225,
+    7
+   ],
+   "ry": 0,
+   "w": 12,
+   "h": 1.225
+  },
+  {
+   "id": "o79",
+   "r": 2,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -4,
+    -1.225,
+    12.5
+   ],
+   "ry": 90,
+   "w": 9,
+   "h": 1.225
+  },
+  {
+   "id": "o80",
+   "r": 2,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    4,
+    -1.225,
+    12.5
+   ],
+   "ry": 90,
+   "w": 9,
+   "h": 1.225
+  },
+  {
+   "id": "o81",
+   "r": 2,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    1,
+    0,
+    -3
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o82",
+   "r": 2,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -3.5,
+    0,
+    -8.5
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o83",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Fachada izquierda",
+   "p": [
+    -6,
+    0,
+    -9
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 10,
+   "h": 10.206,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    2.041
+   ]
+  },
+  {
+   "id": "o84",
+   "r": 2,
+   "t": "ventana",
+   "nombre": "Ventanal gótico",
+   "p": [
+    -6,
+    3.572,
+    -3.94
+   ],
+   "ry": 0,
+   "w": 2,
+   "h": 4.593,
+   "gotica": true
+  },
+  {
+   "id": "o85",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Fachada derecha",
+   "p": [
+    6.25,
+    0,
+    -9
+   ],
+   "ry": 0,
+   "w": 4.5,
+   "d": 10,
+   "h": 10.206,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    2.041
+   ]
+  },
+  {
+   "id": "o86",
+   "r": 2,
+   "t": "ventana",
+   "nombre": "Ventanal gótico",
+   "p": [
+    6.2,
+    2.552,
+    -3.94
+   ],
+   "ry": 0,
+   "w": 2.4,
+   "h": 4.287,
+   "gotica": true
+  },
+  {
+   "id": "o87",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Ala derecha",
+   "p": [
+    13.25,
+    -1.225,
+    -9
+   ],
+   "ry": 0,
+   "w": 9.5,
+   "d": 10,
+   "h": 11.431,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    3.266,
+    7.348
+   ]
+  },
+  {
+   "id": "o88",
+   "r": 2,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    10.5,
+    2.552,
+    -3.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 1.735,
+   "gotica": false
+  },
+  {
+   "id": "o89",
+   "r": 2,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    12.5,
+    2.552,
+    -3.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 1.735,
+   "gotica": false
+  },
+  {
+   "id": "o90",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Contrafuerte",
+   "p": [
+    13.5,
+    -1.225,
+    0.2
+   ],
+   "ry": 0,
+   "w": 1,
+   "d": 1.2,
+   "h": 7.348,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o91",
+   "r": 2,
+   "t": "bloque",
+   "nombre": "Ala izquierda",
+   "p": [
+    -14.75,
+    -1.225,
+    -5.75
+   ],
+   "ry": 0,
+   "w": 6.5,
+   "d": 12.5,
+   "h": 10.41,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    5.307
+   ]
+  },
+  {
+   "id": "o92",
+   "r": 2,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    2.125,
+    0,
+    6.125
+   ],
+   "ry": 90,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o93",
+   "r": 2,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    4.813,
+    -1.225,
+    4.188
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o94",
+   "r": 2,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    9.313,
+    -1.225,
+    5.188
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o95",
+   "r": 3,
+   "t": "bloque",
+   "nombre": "Galería",
+   "p": [
+    1.5,
+    -6.634,
+    -6
+   ],
+   "ry": 0,
+   "w": 11,
+   "d": 40,
+   "h": 6.634,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o96",
+   "r": 3,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    7,
+    0,
+    -2
+   ],
+   "ry": 90,
+   "w": 24,
+   "h": 1.225
+  },
+  {
+   "id": "o97",
+   "r": 3,
+   "t": "bloque",
+   "nombre": "Torre",
+   "p": [
+    0,
+    0,
+    0
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 10,
+   "h": 11.227,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    4.185,
+    7.655
+   ]
+  },
+  {
+   "id": "o98",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    3.06,
+    4.848,
+    3
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.041,
+   "gotica": false
+  },
+  {
+   "id": "o99",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    3.06,
+    4.848,
+    1
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.041,
+   "gotica": false
+  },
+  {
+   "id": "o100",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    3.06,
+    4.848,
+    -1
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.041,
+   "gotica": false
+  },
+  {
+   "id": "o101",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    3.06,
+    4.848,
+    -3
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.041,
+   "gotica": false
+  },
+  {
+   "id": "o102",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -1.8,
+    4.848,
+    5.06
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 1.735,
+   "gotica": false
+  },
+  {
+   "id": "o103",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    0.2,
+    4.848,
+    5.06
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 1.735,
+   "gotica": false
+  },
+  {
+   "id": "o104",
+   "r": 3,
+   "t": "bloque",
+   "nombre": "Contrafuerte",
+   "p": [
+    3.3,
+    0,
+    -5.1
+   ],
+   "ry": 0,
+   "w": 0.6,
+   "d": 1,
+   "h": 5.613,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o105",
+   "r": 3,
+   "t": "bloque",
+   "nombre": "Iglesia",
+   "p": [
+    -7.5,
+    0,
+    11.5
+   ],
+   "ry": 0,
+   "w": 9,
+   "d": 13,
+   "h": 11.737,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    2.041,
+    9.186
+   ]
+  },
+  {
+   "id": "o106",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventanal gótico",
+   "p": [
+    -2.94,
+    2.552,
+    7.5
+   ],
+   "ry": 90,
+   "w": 2.2,
+   "h": 4.593,
+   "gotica": true
+  },
+  {
+   "id": "o107",
+   "r": 3,
+   "t": "ventana",
+   "nombre": "Ventanal gótico",
+   "p": [
+    -2.94,
+    2.552,
+    11.5
+   ],
+   "ry": 90,
+   "w": 2.2,
+   "h": 4.593,
+   "gotica": true
+  },
+  {
+   "id": "o108",
+   "r": 3,
+   "t": "bloque",
+   "nombre": "Atrio",
+   "p": [
+    -0.5,
+    0,
+    14
+   ],
+   "ry": 0,
+   "w": 5,
+   "d": 8,
+   "h": 1.225,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o109",
+   "r": 3,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -0.5,
+    1.225,
+    10
+   ],
+   "ry": 0,
+   "w": 5,
+   "h": 1.225
+  },
+  {
+   "id": "o110",
+   "r": 3,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    2,
+    1.225,
+    12
+   ],
+   "ry": 90,
+   "w": 4,
+   "h": 1.225
+  },
+  {
+   "id": "o111",
+   "r": 3,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    3.5,
+    0,
+    16
+   ],
+   "ry": 90,
+   "w": 4,
+   "d": 3,
+   "h": 1.225,
+   "pasos": 3
+  },
+  {
+   "id": "o112",
+   "r": 3,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    7,
+    -6.634,
+    11
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 7.859,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    7.348
+   ]
+  },
+  {
+   "id": "o113",
+   "r": 3,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    7,
+    1.225,
+    11
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 2.143,
+   "muro": "chico"
+  },
+  {
+   "id": "o114",
+   "r": 3,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    6.063,
+    0,
+    7.438
+   ],
+   "ry": 180,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o115",
+   "r": 3,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    6.375,
+    0,
+    3.625
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o116",
+   "r": 3,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    7.063,
+    0,
+    1.188
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o117",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Logia",
+   "p": [
+    -3,
+    -6.124,
+    2.5
+   ],
+   "ry": 0,
+   "w": 22,
+   "d": 13,
+   "h": 6.124,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o118",
+   "r": 4,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    7,
+    0,
+    6
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o119",
+   "r": 4,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    7,
+    0,
+    4
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o120",
+   "r": 4,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    7,
+    0,
+    2
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o121",
+   "r": 4,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    7,
+    0,
+    0
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o122",
+   "r": 4,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    7,
+    0,
+    -2
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o123",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Pilar delantero",
+   "p": [
+    7,
+    -6.124,
+    9
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 11.125,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    8.573
+   ]
+  },
+  {
+   "id": "o124",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Pilar trasero",
+   "p": [
+    7,
+    -6.124,
+    -5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 11.431,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    8.879
+   ]
+  },
+  {
+   "id": "o125",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Pretil",
+   "p": [
+    -4,
+    -6.124,
+    9.5
+   ],
+   "ry": 0,
+   "w": 20,
+   "d": 1,
+   "h": 8.165,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o126",
+   "r": 4,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -4,
+    2.041,
+    9.5
+   ],
+   "ry": 0,
+   "w": 20,
+   "h": 1.225
+  },
+  {
+   "id": "o127",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Muro exterior",
+   "p": [
+    13,
+    -6.124,
+    -5.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 1,
+   "h": 8.165,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o128",
+   "r": 4,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    13,
+    2.041,
+    -5.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "h": 1.225
+  },
+  {
+   "id": "o129",
+   "r": 4,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    1,
+    0,
+    -5.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 3,
+   "h": 1.225,
+   "pasos": 3
+  },
+  {
+   "id": "o130",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Terraza alta",
+   "p": [
+    2,
+    0,
+    -12.5
+   ],
+   "ry": 0,
+   "w": 12,
+   "d": 11,
+   "h": 1.225,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o131",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Edificio",
+   "p": [
+    -11.5,
+    0,
+    -1.5
+   ],
+   "ry": 0,
+   "w": 9,
+   "d": 7,
+   "h": 8.675,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    3.572
+   ]
+  },
+  {
+   "id": "o132",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Edificio contiguo",
+   "p": [
+    -5.5,
+    0,
+    -9
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 10,
+   "h": 8.165,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    3.572
+   ]
+  },
+  {
+   "id": "o133",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Cobertizo",
+   "p": [
+    -6,
+    -6.124,
+    11
+   ],
+   "ry": 0,
+   "w": 12,
+   "d": 2,
+   "h": 7.859,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o134",
+   "r": 4,
+   "t": "bloque",
+   "nombre": "Explanada",
+   "p": [
+    13,
+    -5.103,
+    4.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 19,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o135",
+   "r": 4,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    -4.875,
+    0,
+    7.125
+   ],
+   "ry": 180,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o136",
+   "r": 4,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    -2.937,
+    0,
+    6.188
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o137",
+   "r": 4,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    -4.75,
+    0,
+    1.25
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o138",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Camino",
+   "p": [
+    0,
+    -2.041,
+    -0.5
+   ],
+   "ry": 0,
+   "w": 28,
+   "d": 15,
+   "h": 2.041,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o139",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Losas",
+   "p": [
+    -7.5,
+    -1.99,
+    -3
+   ],
+   "ry": 0,
+   "w": 13,
+   "d": 10,
+   "h": 2.041,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o140",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Bajada",
+   "p": [
+    9.25,
+    -2.041,
+    12.5
+   ],
+   "ry": 0,
+   "w": 9.5,
+   "d": 11,
+   "h": 2.041,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o141",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Jamba",
+   "p": [
+    3.5,
+    -4.082,
+    7.5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 10.104,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o142",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Jamba izquierda",
+   "p": [
+    -6,
+    -4.082,
+    7.5
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 2,
+   "h": 10.104,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o143",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Techo del paso",
+   "p": [
+    -2.75,
+    6.022,
+    7.5
+   ],
+   "ry": 0,
+   "w": 14.5,
+   "d": 2,
+   "h": 1.225,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o144",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Calle oeste",
+   "p": [
+    -14.5,
+    -2.092,
+    -3.5
+   ],
+   "ry": 0,
+   "w": 15,
+   "d": 21,
+   "h": 2.041,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o145",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Explanada",
+   "p": [
+    -7,
+    -5.613,
+    15.25
+   ],
+   "ry": 0,
+   "w": 22,
+   "d": 9.5,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o146",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Pasadizo",
+   "p": [
+    -3,
+    -4.593,
+    9.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 2,
+   "h": 4.593,
+   "muro": "chico",
+   "techo": "rombo"
+  },
+  {
+   "id": "o147",
+   "r": 5,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    -3,
+    0,
+    10.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "h": 1.225
+  },
+  {
+   "id": "o148",
+   "r": 5,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    2,
+    0,
+    9.5
+   ],
+   "ry": 90,
+   "w": 2,
+   "h": 1.225
+  },
+  {
+   "id": "o149",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Edificio",
+   "p": [
+    -2,
+    0,
+    -7.5
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 5,
+   "h": 10.206,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    2.96
+   ]
+  },
+  {
+   "id": "o150",
+   "r": 5,
+   "t": "bloque",
+   "nombre": "Ala con ventanas",
+   "p": [
+    10.5,
+    0,
+    -11.5
+   ],
+   "ry": 0,
+   "w": 15,
+   "d": 9,
+   "h": 10.206,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    2.96
+   ]
+  },
+  {
+   "id": "o151",
+   "r": 5,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    5,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o152",
+   "r": 5,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    7,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o153",
+   "r": 5,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    9,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o154",
+   "r": 5,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    11,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o155",
+   "r": 5,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    13,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o156",
+   "r": 5,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    13,
+    0,
+    3
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o157",
+   "r": 5,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    13,
+    0,
+    11
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o158",
+   "r": 5,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    16,
+    0,
+    -2
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o159",
+   "r": 5,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    13,
+    0,
+    19
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o160",
+   "r": 5,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    15.5,
+    -1.225,
+    2
+   ],
+   "ry": 90,
+   "w": 8,
+   "d": 3,
+   "h": 1.225,
+   "pasos": 3
+  },
+  {
+   "id": "o161",
+   "r": 5,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    -6.562,
+    0,
+    -3.687
+   ],
+   "ry": 90,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o162",
+   "r": 5,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    -3.125,
+    0,
+    -3.875
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o163",
+   "r": 5,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    -0.687,
+    0,
+    -3.812
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o164",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Galería norte",
+   "p": [
+    -2.5,
+    0,
+    -7
+   ],
+   "ry": 0,
+   "w": 9,
+   "d": 22,
+   "h": 0.816,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o165",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Galería",
+   "p": [
+    5.5,
+    -0.51,
+    6.5
+   ],
+   "ry": 0,
+   "w": 25,
+   "d": 5,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o166",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Patio",
+   "p": [
+    10,
+    -0.51,
+    -7
+   ],
+   "ry": 0,
+   "w": 16,
+   "d": 22,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o167",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Damero norte",
+   "p": [
+    6,
+    -0.051,
+    -11
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 8,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o168",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Damero este",
+   "p": [
+    15,
+    -0.051,
+    -0.5
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 7,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o169",
+   "r": 6,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    3,
+    0,
+    4.5
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 1,
+   "h": 0.816,
+   "pasos": 2
+  },
+  {
+   "id": "o170",
+   "r": 6,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    0,
+    0,
+    2
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o171",
+   "r": 6,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    0,
+    0.816,
+    -6
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o172",
+   "r": 6,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    0,
+    0.816,
+    -14
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o173",
+   "r": 6,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    3,
+    0,
+    5
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o174",
+   "r": 6,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    11,
+    0,
+    5
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o175",
+   "r": 6,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    19,
+    0,
+    5
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o176",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Muro del claustro",
+   "p": [
+    -10.5,
+    0,
+    -4
+   ],
+   "ry": 0,
+   "w": 7,
+   "d": 28,
+   "h": 10.206,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o177",
+   "r": 6,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -6.94,
+    4.389,
+    8
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o178",
+   "r": 6,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -6.94,
+    4.389,
+    6
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o179",
+   "r": 6,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -6.94,
+    4.389,
+    4
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o180",
+   "r": 6,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -6.94,
+    4.389,
+    2
+   ],
+   "ry": 90,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o181",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Cobertizo",
+   "p": [
+    3,
+    -2.041,
+    15
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 6,
+   "h": 5.409,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o182",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Murete",
+   "p": [
+    10,
+    -1.021,
+    14.5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 1,
+   "h": 1.837,
+   "muro": "grande",
+   "techo": "teja"
+  },
+  {
+   "id": "o183",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Losas",
+   "p": [
+    11,
+    -0.51,
+    11.5
+   ],
+   "ry": 0,
+   "w": 14,
+   "d": 5,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o184",
+   "r": 6,
+   "t": "bloque",
+   "nombre": "Losas",
+   "p": [
+    -5,
+    -1.531,
+    14.5
+   ],
+   "ry": 0,
+   "w": 18,
+   "d": 11,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o185",
+   "r": 6,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    -4,
+    0,
+    9.25
+   ],
+   "ry": 180,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o186",
+   "r": 6,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    -2.687,
+    0.816,
+    7.438
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o187",
+   "r": 6,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    -2.75,
+    0.816,
+    4.75
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o188",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Galería norte",
+   "p": [
+    -2.5,
+    0,
+    -3
+   ],
+   "ry": 0,
+   "w": 31,
+   "d": 8,
+   "h": 0.816,
+   "muro": "chico",
+   "techo": "losa"
+  },
+  {
+   "id": "o189",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Galería este",
+   "p": [
+    15.5,
+    -0.51,
+    3.5
+   ],
+   "ry": 0,
+   "w": 5,
+   "d": 21,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o190",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Patio",
+   "p": [
+    -2.5,
+    -0.51,
+    9.5
+   ],
+   "ry": 0,
+   "w": 31,
+   "d": 17,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o191",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Damero",
+   "p": [
+    -3,
+    -0.051,
+    5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 4,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o192",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Damero del pabellón",
+   "p": [
+    -3,
+    -0.051,
+    12.5
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 11,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o193",
+   "r": 7,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    10,
+    0,
+    2
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 2,
+   "h": 0.816,
+   "pasos": 2
+  },
+  {
+   "id": "o194",
+   "r": 7,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -14,
+    0.816,
+    0
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o195",
+   "r": 7,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -6,
+    0.816,
+    0
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o196",
+   "r": 7,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    2,
+    0.816,
+    0
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o197",
+   "r": 7,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    10,
+    0,
+    0
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o198",
+   "r": 7,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    13,
+    0,
+    3
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o199",
+   "r": 7,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    13,
+    0,
+    11
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o200",
+   "r": 7,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    13,
+    0,
+    19
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o201",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Muro del claustro",
+   "p": [
+    0,
+    0,
+    -10.5
+   ],
+   "ry": 0,
+   "w": 36,
+   "d": 7,
+   "h": 10.206,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o202",
+   "r": 7,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    4,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o203",
+   "r": 7,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    6,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o204",
+   "r": 7,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    8,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o205",
+   "r": 7,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    10,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o206",
+   "r": 7,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    12,
+    4.185,
+    -6.94
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o207",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    1,
+    0,
+    13
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o208",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    -7,
+    0,
+    13
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o209",
+   "r": 7,
+   "t": "bloque",
+   "nombre": "Pabellón, dintel",
+   "p": [
+    -3,
+    6.328,
+    16
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 8,
+   "h": 1.633,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    0.816
+   ]
+  },
+  {
+   "id": "o210",
+   "r": 7,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    -3,
+    7.961,
+    16
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 6,
+   "h": 4.797,
+   "muro": "chico"
+  },
+  {
+   "id": "o211",
+   "r": 7,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    -1.5,
+    0.816,
+    -3
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o212",
+   "r": 7,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    -2.875,
+    0.816,
+    -2.875
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o213",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Patio",
+   "p": [
+    3.5,
+    -0.51,
+    -1
+   ],
+   "ry": 0,
+   "w": 29,
+   "d": 26,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o214",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Camino este-oeste",
+   "p": [
+    3.5,
+    -0.051,
+    -2
+   ],
+   "ry": 0,
+   "w": 29,
+   "d": 4,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o215",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Camino norte-sur",
+   "p": [
+    4,
+    -0.026,
+    -1
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 26,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o216",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Galería norte",
+   "p": [
+    -14.5,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "w": 7,
+   "d": 24,
+   "h": 0.816,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o217",
+   "r": 8,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    -10,
+    0,
+    7.5
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 3,
+   "h": 0.816,
+   "pasos": 2
+  },
+  {
+   "id": "o218",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Galería sur",
+   "p": [
+    0,
+    -0.51,
+    15
+   ],
+   "ry": 0,
+   "w": 36,
+   "d": 6,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o219",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Patio norte",
+   "p": [
+    3.5,
+    -0.51,
+    -17
+   ],
+   "ry": 0,
+   "w": 29,
+   "d": 6,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o220",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Galería este",
+   "p": [
+    19.5,
+    -0.51,
+    -1
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 26,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o221",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    1,
+    0,
+    1
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o222",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    7,
+    0,
+    1
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o223",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    1,
+    0,
+    -5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o224",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    7,
+    0,
+    -5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o225",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Pabellón, dintel",
+   "p": [
+    4,
+    6.328,
+    -2
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 8,
+   "h": 1.633,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    0.816
+   ]
+  },
+  {
+   "id": "o226",
+   "r": 8,
+   "t": "piramide",
+   "nombre": "Remate piramidal",
+   "p": [
+    4,
+    7.961,
+    -2
+   ],
+   "ry": 0,
+   "w": 5,
+   "d": 5,
+   "h": 4.797,
+   "muro": "chico"
+  },
+  {
+   "id": "o227",
+   "r": 8,
+   "t": "bloque",
+   "nombre": "Brocal",
+   "p": [
+    4,
+    0,
+    -2
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 3,
+   "h": 0.714,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o228",
+   "r": 8,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -1,
+    0,
+    13
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o229",
+   "r": 8,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    7,
+    0,
+    13
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o230",
+   "r": 8,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    15,
+    0,
+    13
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o231",
+   "r": 8,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    19,
+    0,
+    9
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o232",
+   "r": 8,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    19,
+    0,
+    1
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o233",
+   "r": 8,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -9,
+    0,
+    13
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o234",
+   "r": 8,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -12,
+    0.816,
+    -1
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o235",
+   "r": 8,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -12,
+    0.816,
+    -3
+   ],
+   "ry": 0,
+   "h": 4.491,
+   "w": 1.1
+  },
+  {
+   "id": "o236",
+   "r": 8,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    8.625,
+    0,
+    10.625
+   ],
+   "ry": 0,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o237",
+   "r": 8,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    9.188,
+    0,
+    8.813
+   ],
+   "ry": 0,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o238",
+   "r": 8,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    12.5,
+    0,
+    9
+   ],
+   "ry": 180,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o239",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Galería",
+   "p": [
+    0,
+    -3.062,
+    3
+   ],
+   "ry": 0,
+   "w": 36,
+   "d": 10,
+   "h": 3.062,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o240",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Pasillo de la arcada",
+   "p": [
+    0,
+    -3.011,
+    -2
+   ],
+   "ry": 0,
+   "w": 36,
+   "d": 4,
+   "h": 3.062,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o241",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Patio",
+   "p": [
+    -2.5,
+    -2.985,
+    -10.5
+   ],
+   "ry": 0,
+   "w": 31,
+   "d": 15,
+   "h": 3.062,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o242",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Damero",
+   "p": [
+    -2,
+    0.026,
+    -11
+   ],
+   "ry": 0,
+   "w": 4,
+   "d": 14,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o243",
+   "r": 9,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -15,
+    0,
+    -1
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o244",
+   "r": 9,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -7,
+    0,
+    -1
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o245",
+   "r": 9,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    1,
+    0,
+    -1
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o246",
+   "r": 9,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    9,
+    0,
+    -1
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o247",
+   "r": 9,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    13,
+    0,
+    -6
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o248",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    1,
+    0,
+    -13
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o249",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    -5,
+    0,
+    -13
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o250",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    1,
+    0,
+    -19
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o251",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Pabellón, pilar",
+   "p": [
+    -5,
+    0,
+    -19
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 6.328,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o252",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Pabellón, dintel",
+   "p": [
+    -2,
+    6.328,
+    -16
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 8,
+   "h": 1.633,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    0.816
+   ]
+  },
+  {
+   "id": "o253",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Pretil",
+   "p": [
+    9,
+    -5.103,
+    9
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 2,
+   "h": 7.655,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    4.287
+   ]
+  },
+  {
+   "id": "o254",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Machón",
+   "p": [
+    3,
+    -5.103,
+    9
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 9.186,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    4.287
+   ]
+  },
+  {
+   "id": "o255",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Ala con ventanas",
+   "p": [
+    -6,
+    -5.103,
+    9
+   ],
+   "ry": 0,
+   "w": 16,
+   "d": 2,
+   "h": 10.104,
+   "muro": "chico",
+   "techo": "madera",
+   "frisos": [
+    4.287
+   ]
+  },
+  {
+   "id": "o256",
+   "r": 9,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -9,
+    1.225,
+    10.06
+   ],
+   "ry": 0,
+   "w": 0.9,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o257",
+   "r": 9,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -7,
+    1.225,
+    10.06
+   ],
+   "ry": 0,
+   "w": 0.9,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o258",
+   "r": 9,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -5,
+    1.225,
+    10.06
+   ],
+   "ry": 0,
+   "w": 0.9,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o259",
+   "r": 9,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -3,
+    1.225,
+    10.06
+   ],
+   "ry": 0,
+   "w": 0.9,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o260",
+   "r": 9,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    -1,
+    1.225,
+    10.06
+   ],
+   "ry": 0,
+   "w": 0.9,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o261",
+   "r": 9,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    1,
+    1.225,
+    10.06
+   ],
+   "ry": 0,
+   "w": 0.9,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o262",
+   "r": 9,
+   "t": "bloque",
+   "nombre": "Muralla",
+   "p": [
+    0,
+    -6.124,
+    10.15
+   ],
+   "ry": 0,
+   "w": 28,
+   "d": 0.3,
+   "h": 5.001,
+   "muro": "grande",
+   "techo": "teja"
+  },
+  {
+   "id": "o263",
+   "r": 9,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    8.125,
+    0,
+    -3.625
+   ],
+   "ry": 0,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o264",
+   "r": 9,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    9.875,
+    0,
+    -6.125
+   ],
+   "ry": 0,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o265",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Plaza",
+   "p": [
+    -4.5,
+    -3.062,
+    0
+   ],
+   "ry": 0,
+   "w": 27,
+   "d": 36,
+   "h": 3.062,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o266",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Galería",
+   "p": [
+    -1,
+    -0.97,
+    11.5
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 13,
+   "h": 1.021,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o267",
+   "r": 10,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -4,
+    0,
+    6
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o268",
+   "r": 10,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -12,
+    0,
+    6
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o269",
+   "r": 10,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -1,
+    0,
+    9
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o270",
+   "r": 10,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    -1,
+    0,
+    17
+   ],
+   "ry": 90,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o271",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Pretil alto",
+   "p": [
+    10,
+    -6.634,
+    -1
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 14,
+   "h": 8.675,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o272",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Pretil bajo",
+   "p": [
+    10,
+    -6.634,
+    12
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 12,
+   "h": 7.757,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o273",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Muralla",
+   "p": [
+    11.15,
+    -7.144,
+    5
+   ],
+   "ry": 0,
+   "w": 0.3,
+   "d": 26,
+   "h": 7.451,
+   "muro": "grande",
+   "techo": "teja"
+  },
+  {
+   "id": "o274",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -2,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.899,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    2.756
+   ]
+  },
+  {
+   "id": "o275",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    4,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.899,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    2.756
+   ]
+  },
+  {
+   "id": "o276",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    10,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.899,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    2.756
+   ]
+  },
+  {
+   "id": "o277",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Muro alto",
+   "p": [
+    4,
+    4.899,
+    -6
+   ],
+   "ry": 0,
+   "w": 14,
+   "d": 2,
+   "h": 5.307,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    1.123
+   ]
+  },
+  {
+   "id": "o278",
+   "r": 10,
+   "t": "bloque",
+   "nombre": "Edificio",
+   "p": [
+    -11.5,
+    0,
+    -9.5
+   ],
+   "ry": 0,
+   "w": 9,
+   "d": 9,
+   "h": 10.206,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o279",
+   "r": 10,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    -6,
+    0,
+    4.75
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o280",
+   "r": 10,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    -4.437,
+    0,
+    3.188
+   ],
+   "ry": 180,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o281",
+   "r": 10,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    -5.625,
+    0,
+    0
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o282",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Plaza",
+   "p": [
+    -4,
+    -5.103,
+    -2.5
+   ],
+   "ry": 0,
+   "w": 28,
+   "d": 23,
+   "h": 5.103,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o283",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Acceso",
+   "p": [
+    0.5,
+    -0.051,
+    -10
+   ],
+   "ry": 0,
+   "w": 7,
+   "d": 8,
+   "h": 0.102,
+   "muro": "grande",
+   "techo": "damero"
+  },
+  {
+   "id": "o284",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -8,
+    0,
+    4
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.389,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    2.858
+   ]
+  },
+  {
+   "id": "o285",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -8,
+    0,
+    -2
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.389,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    2.858
+   ]
+  },
+  {
+   "id": "o286",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -8,
+    0,
+    -8
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 4.389,
+   "muro": "chico",
+   "techo": "teja",
+   "frisos": [
+    2.858
+   ]
+  },
+  {
+   "id": "o287",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Muro de los soportales",
+   "p": [
+    -8,
+    4.389,
+    2.5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 23,
+   "h": 5.818,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    1.327
+   ]
+  },
+  {
+   "id": "o288",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Edificio",
+   "p": [
+    -6,
+    0,
+    -11.5
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 9,
+   "h": 10.206,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o289",
+   "r": 11,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    0,
+    0,
+    -6
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o290",
+   "r": 11,
+   "t": "arco",
+   "nombre": "Arco",
+   "p": [
+    0,
+    0,
+    -12
+   ],
+   "ry": 0,
+   "w": 6,
+   "h": 8.42,
+   "hc": 4.491
+  },
+  {
+   "id": "o291",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Ala con ventanas",
+   "p": [
+    10,
+    0,
+    -9.75
+   ],
+   "ry": 0,
+   "w": 12,
+   "d": 8.5,
+   "h": 10.206,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o292",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    7,
+    3.98,
+    -5.44
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o293",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    9,
+    3.98,
+    -5.44
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o294",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    11,
+    3.98,
+    -5.44
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o295",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    13,
+    3.98,
+    -5.44
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.245,
+   "gotica": false
+  },
+  {
+   "id": "o296",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Machón",
+   "p": [
+    9,
+    0,
+    -1
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 3.266,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o297",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Pretil",
+   "p": [
+    9,
+    0,
+    -5.5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 7,
+   "h": 2.756,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o298",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Machón",
+   "p": [
+    9,
+    0,
+    5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 3.266,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o299",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Pretil",
+   "p": [
+    9,
+    -3.062,
+    8.5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 5,
+   "h": 5.307,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o300",
+   "r": 11,
+   "t": "escalera",
+   "nombre": "Escalera",
+   "p": [
+    11.5,
+    -1.225,
+    2
+   ],
+   "ry": 90,
+   "w": 4,
+   "d": 3,
+   "h": 1.225,
+   "pasos": 3
+  },
+  {
+   "id": "o301",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Calle baja",
+   "p": [
+    14,
+    -1.786,
+    3
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 30,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o302",
+   "r": 11,
+   "t": "balaustrada",
+   "nombre": "Balaustrada",
+   "p": [
+    1.5,
+    0,
+    9
+   ],
+   "ry": 0,
+   "w": 11,
+   "h": 1.225
+  },
+  {
+   "id": "o303",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Muro exterior",
+   "p": [
+    2,
+    -6.124,
+    9.15
+   ],
+   "ry": 0,
+   "w": 12,
+   "d": 0.3,
+   "h": 6.124,
+   "muro": "grande",
+   "techo": "teja"
+  },
+  {
+   "id": "o304",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    0,
+    -5.103,
+    9.36
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o305",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    2,
+    -5.103,
+    9.36
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o306",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    4,
+    -5.103,
+    9.36
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o307",
+   "r": 11,
+   "t": "ventana",
+   "nombre": "Ventana",
+   "p": [
+    6,
+    -5.103,
+    9.36
+   ],
+   "ry": 0,
+   "w": 1,
+   "h": 2.347,
+   "gotica": false
+  },
+  {
+   "id": "o308",
+   "r": 11,
+   "t": "bloque",
+   "nombre": "Cobertizo",
+   "p": [
+    -9,
+    -6.124,
+    9
+   ],
+   "ry": 0,
+   "w": 10,
+   "d": 2,
+   "h": 8.165,
+   "muro": "grande",
+   "techo": "madera"
+  },
+  {
+   "id": "o309",
+   "r": 11,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    -1.125,
+    0,
+    -4.875
+   ],
+   "ry": 90,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o310",
+   "r": 11,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    1.938,
+    0,
+    -3.937
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o311",
+   "r": 11,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    6.625,
+    0,
+    -4.375
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o312",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Sala",
+   "p": [
+    2.5,
+    -5.613,
+    0
+   ],
+   "ry": 0,
+   "w": 17,
+   "d": 18,
+   "h": 5.613,
+   "muro": "grande",
+   "techo": "losa"
+  },
+  {
+   "id": "o313",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Exterior",
+   "p": [
+    -1.5,
+    -0.561,
+    13.5
+   ],
+   "ry": 0,
+   "w": 21,
+   "d": 9,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "rombo"
+  },
+  {
+   "id": "o314",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Trasera oeste",
+   "p": [
+    -10,
+    -0.561,
+    -1.5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 21,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o315",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Machón",
+   "p": [
+    -2,
+    0,
+    10
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 2.858,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o316",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Tapia",
+   "p": [
+    -7.5,
+    0,
+    10
+   ],
+   "ry": 0,
+   "w": 9,
+   "d": 2,
+   "h": 2.245,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o317",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Machón",
+   "p": [
+    4,
+    0,
+    10
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 2,
+   "h": 2.552,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o318",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Tapia",
+   "p": [
+    8,
+    -5.613,
+    10
+   ],
+   "ry": 0,
+   "w": 6,
+   "d": 2,
+   "h": 7.246,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o319",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Pretil",
+   "p": [
+    10,
+    -5.613,
+    6
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 6,
+   "h": 7.246,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o320",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Muro oeste",
+   "p": [
+    -7.5,
+    0,
+    8
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 2,
+   "h": 3.572,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o321",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -7.5,
+    0,
+    3.2
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 1.6,
+   "h": 3.572,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o322",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -7.5,
+    0,
+    -0.8
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 1.6,
+   "h": 3.572,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o323",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Pilar",
+   "p": [
+    -7.5,
+    0,
+    -7
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 6,
+   "h": 3.572,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o324",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Muro alto",
+   "p": [
+    -7.5,
+    3.572,
+    1
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 22,
+   "h": 6.124,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    1.123
+   ]
+  },
+  {
+   "id": "o325",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Tarima",
+   "p": [
+    -2,
+    0,
+    -7.5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 3,
+   "h": 0.816,
+   "muro": "chico",
+   "techo": "rombo"
+  },
+  {
+   "id": "o326",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Tarima",
+   "p": [
+    4,
+    0,
+    -5
+   ],
+   "ry": 0,
+   "w": 8,
+   "d": 2,
+   "h": 0.816,
+   "muro": "chico",
+   "techo": "rombo"
+  },
+  {
+   "id": "o327",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Tarima",
+   "p": [
+    9.5,
+    0,
+    -7.5
+   ],
+   "ry": 0,
+   "w": 3,
+   "d": 3,
+   "h": 0.816,
+   "muro": "chico",
+   "techo": "rombo"
+  },
+  {
+   "id": "o328",
+   "r": 12,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    0,
+    0.816,
+    -7
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o329",
+   "r": 12,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -2,
+    0.816,
+    -7
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o330",
+   "r": 12,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    -4,
+    0.816,
+    -7
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o331",
+   "r": 12,
+   "t": "columna",
+   "nombre": "Columna",
+   "p": [
+    8,
+    0,
+    -7
+   ],
+   "ry": 0,
+   "h": 3.572,
+   "w": 1.1
+  },
+  {
+   "id": "o332",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Patio de arena",
+   "p": [
+    6,
+    -0.459,
+    -9
+   ],
+   "ry": 0,
+   "w": 24,
+   "d": 6,
+   "h": 0.51,
+   "muro": "grande",
+   "techo": "arena"
+  },
+  {
+   "id": "o333",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Muro del fondo",
+   "p": [
+    3,
+    0,
+    -13
+   ],
+   "ry": 0,
+   "w": 30,
+   "d": 2,
+   "h": 9.696,
+   "muro": "grande",
+   "techo": "teja",
+   "frisos": [
+    7.655
+   ]
+  },
+  {
+   "id": "o334",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Contrafuerte",
+   "p": [
+    -2.5,
+    0,
+    -11.5
+   ],
+   "ry": 0,
+   "w": 1,
+   "d": 1,
+   "h": 2.245,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o335",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Contrafuerte",
+   "p": [
+    -0.5,
+    0,
+    -11.5
+   ],
+   "ry": 0,
+   "w": 1,
+   "d": 1,
+   "h": 2.245,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o336",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Contrafuerte",
+   "p": [
+    1.5,
+    0,
+    -11.5
+   ],
+   "ry": 0,
+   "w": 1,
+   "d": 1,
+   "h": 2.245,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o337",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Contrafuerte",
+   "p": [
+    3.5,
+    0,
+    -11.5
+   ],
+   "ry": 0,
+   "w": 1,
+   "d": 1,
+   "h": 2.245,
+   "muro": "chico",
+   "techo": "teja"
+  },
+  {
+   "id": "o338",
+   "r": 12,
+   "t": "bloque",
+   "nombre": "Cobertizo",
+   "p": [
+    14,
+    -5.613,
+    -1.5
+   ],
+   "ry": 0,
+   "w": 2,
+   "d": 9,
+   "h": 4.389,
+   "muro": "chico",
+   "techo": "madera"
+  },
+  {
+   "id": "o339",
+   "r": 12,
+   "t": "monje",
+   "nombre": "Abad",
+   "p": [
+    -4.687,
+    0,
+    8.438
+   ],
+   "ry": 90,
+   "h": 3.368,
+   "habito": "#1b1614",
+   "pelo": "#9aa3c4"
+  },
+  {
+   "id": "o340",
+   "r": 12,
+   "t": "monje",
+   "nombre": "Adso",
+   "p": [
+    -0.062,
+    0,
+    10.063
+   ],
+   "ry": 180,
+   "h": 2.858,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  },
+  {
+   "id": "o341",
+   "r": 12,
+   "t": "monje",
+   "nombre": "Guillermo",
+   "p": [
+    0.063,
+    0,
+    7.938
+   ],
+   "ry": 180,
+   "h": 3.368,
+   "habito": "#6e4a28",
+   "pelo": "#0c0a0a"
+  }
+ ]
+}
