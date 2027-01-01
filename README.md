@@ -23,9 +23,12 @@ The model covers 93 game screens: 78 rebuilt from screenshots and 15 deduced. It
 | `index.html` | The editor, in one self-contained file |
 | `recorrido.html` | The first-person walk, also in one self-contained file |
 | `abadia.glb` | The complete model, for Blender and other 3D tools |
+| `cubiertas.html` | A viewer that puts the roofs on the abbey and lifts them off |
+| `cubiertas/` | The roofs: one GLB for Blender and one STL per piece for printing |
 | `escena.json` | The original scene, which the editor can open |
 | `escena-13-estancias.json` | The previous version, with only the first 13 rooms |
 | `escena-separada.json` | The first version, with those rooms not yet joined |
+| `impresion/` | The printable abbey and roofs: one STL per piece, and a GLB of everything assembled |
 | `src/` | Source code and data for the editor and the walk |
 | `docs/` | The process document and its images |
 
@@ -57,6 +60,29 @@ The interface is in Spanish. These are the main controls:
 | Esc | Deselect |
 
 When you select a room, the editor hides the floors above it and any tall neighbouring walls that would block the view. The full view shows only one group of monks, so that they are not repeated in every room.
+
+## The roofs
+
+The game never shows the abbey's roofs, so these are invented: plain clay tiles, short eaves on stone corbels, narrow windows and a simple bell tower, in the style of a 14th-century abbey in northern Italy. They come as 11 separate pieces whose undersides follow the uneven wall tops.
+
+**In Blender.** Import `abadia.glb` and then `cubiertas/cubiertas.glb`. They share the same coordinates, so the roofs land in place.
+
+The STL files in `cubiertas/` fit the original model. To print the whole abbey, use the next section instead.
+
+To generate them again, run `node src/cubiertas.mjs <folder>`, where the folder has `manifold-3d@3` in its `node_modules`.
+
+## Printing the abbey
+
+`impresion/` holds a sturdier version of the abbey, with roofs fitted to it. The original model does not change. The scale is 2 mm per cell, so the whole abbey is about 40 × 34 cm, and every piece fits a 220 mm bed.
+
+- **Railings:** balusters grow from 0.4 to 1.2 mm, with fewer of them.
+- **Columns:** shafts grow to 2.4 mm.
+- **Windows, doors and friezes:** these become low relief. The painted textures are not printed, and the monks are left out.
+- **Loose lintels:** a few that floated in the model now have jambs or a small pillar.
+
+The files are numbered in assembly order. Files 01 to 04 are the ground floor, joined with the 3 mm pins in `00-clavijas.stl`. Then come the scriptorium, the library and the roofs. The clearance is 0.25 mm at the sides. The upper floors and the roofs need supports. Nothing has been printed yet, so start with the bell tower as a test.
+
+To generate it again, run `node src/cubiertas.mjs <folder> --imprimir`.
 
 ## Walking through the abbey
 
