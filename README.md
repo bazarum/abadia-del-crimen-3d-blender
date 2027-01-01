@@ -8,9 +8,11 @@ The model covers 93 game screens: 78 rebuilt from screenshots and 15 deduced. It
 
 **[How it was made](docs/PROCESS.md)** explains the full process, step by step and with pictures.
 
+**[Visit the website](https://bazarum.github.io/abadia-del-crimen-3d-blender/)** to walk through the abbey, lift its roofs or edit it, with nothing to install. The page is in Spanish.
+
 ## Quick start
 
-**Edit it in the browser.** Download the repository and double-click `index.html`. It works offline and saves your changes in the browser.
+**Edit it in the browser.** Download the repository and double-click `editor.html`. It works offline and saves your changes in the browser.
 
 **Walk through it.** Double-click `recorrido.html` and press *Andar* to see the abbey through William's eyes.
 
@@ -20,7 +22,8 @@ The model covers 93 game screens: 78 rebuilt from screenshots and 15 deduced. It
 
 | File | Contents |
 | --- | --- |
-| `index.html` | The editor, in one self-contained file |
+| `index.html` | The home page of the website |
+| `editor.html` | The editor, in one self-contained file |
 | `recorrido.html` | The first-person walk, also in one self-contained file |
 | `abadia.glb` | The complete model, for Blender and other 3D tools |
 | `cubiertas.html` | A viewer that puts the roofs on the abbey and lifts them off |
@@ -118,4 +121,4 @@ In `src/`, `estancias.mjs` holds the 13 rooms measured by hand, `plantas.json` t
 
 The game's height grid and screen layout were consulted through public reverse-engineering work: [antxiko/LaAbadiaDelCrimen-disassembly](https://github.com/antxiko/LaAbadiaDelCrimen-disassembly), [luzbel/VigasocoSDL](https://github.com/luzbel/VigasocoSDL) and [napo/abadia-atlas](https://github.com/napo/abadia-atlas) (AGPL-3.0). Their code and files are not included here, but the floor heights and room positions in this model derive from that information. The routes in `src/ruta.json` derive from the playthrough in [LaAbadIAdelCrimen/VigasocoSDL-AI](https://github.com/LaAbadIAdelCrimen/VigasocoSDL-AI), which does not state a licence.
 
-This is an unofficial fan project. The screenshots and textures embedded in `index.html`, `recorrido.html`, `src/recursos.json`, `abadia.glb` and `docs/images/` come from the game and belong to their respective owners. This repository does not have a licence yet.
+This is an unofficial fan project. The screenshots and textures embedded in `editor.html`, `recorrido.html`, `src/recursos.json`, `abadia.glb` and `docs/images/` come from the game and belong to their respective owners. This repository does not have a licence yet.
