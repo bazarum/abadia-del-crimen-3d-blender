@@ -1,31 +1,84 @@
-# La abadía en 3D
+# The Abbey of Crime in 3D
 
-Reconstrucción editable de *La abadía del crimen* entera: planta baja, scriptorium y biblioteca, unidas en un solo modelo por las mismas escaleras que en el juego. Son 93 pantallas: 78 levantadas con capturas y 15 deducidas.
+An editable 3D reconstruction of the whole abbey from *La abadía del crimen*, the 1987 Spanish isometric game by Paco Menéndez and Juan Delcán. The ground floor, the scriptorium and the library are joined into a single model by the same staircases as in the game.
 
-- `index.html`: el editor. Se abre con doble clic, sin conexión. Guarda solo los cambios en el navegador.
-- `abadia.glb`: el plano completo para Blender (Archivo > Importar > glTF 2.0). Cada pieza es un objeto con nombre, dentro de su estancia.
-- `escena.json`: el plano original. El editor lo abre con «Abrir» y guarda los tuyos con «Guardar escena».
-- `escena-13-estancias.json`: la versión anterior, solo con las 13 primeras estancias. También se abre con «Abrir».
-- `escena-separada.json`: la primera versión, con las estancias sueltas. También se abre con «Abrir».
-- `src/`: código del editor. `estancias.mjs` tiene las 13 estancias medidas a mano, `plantas.json` las demás (generadas a partir de las capturas) y `piezas.mjs` la geometría.
-  Para regenerar `index.html`: `npm i three@0.170.0 esbuild@0.24.0` en una carpeta aparte y `sh src/construir.sh <carpeta>`.
+![The whole abbey, with the three floors joined](docs/images/overview.png)
 
-Abajo se puede ocultar cada planta y «Separar plantas» las levanta para ver lo que hay debajo. Solo cambia la vista: las plantas siguen pegadas en la escena y en el GLB.
+The model covers 93 game screens: 78 rebuilt from screenshots and 15 deduced. It contains 2,808 editable pieces.
 
-Al elegir una estancia, la cámara se pone como en el juego, se ocultan las plantas de encima y no se dibujan los muros altos vecinos que la taparían. En el plano entero solo se ve un grupo de monjes.
+**[How it was made](docs/PROCESS.md)** explains the full process, step by step and with pictures.
 
-Atajos: M mover, R girar, E escalar, Cmd+D duplicar, Supr borrar, Cmd+Z deshacer, Esc soltar.
+## Quick start
 
-## De dónde sale cada cosa
+**Edit it in the browser.** Download the repository and double-click `index.html`. It works offline and saves your changes in the browser.
 
-- Posición, orientación y altura del suelo de cada pantalla: la rejilla original del juego, consultada en trabajos públicos de ingeniería inversa (antxiko/LaAbadiaDelCrimen-disassembly, VigasocoSDL y napo/abadia-atlas). No se ha copiado su código ni sus archivos.
-- Muros, arcos, columnas, muebles, puertas y texturas: las capturas. En las 13 primeras estancias, medidos a mano; en las demás, ajustados con un programa que busca la altura de muro que mejor explica cada captura.
-- Nombres: algunos son del juego (celda del abad, scriptorium, Finis Africae) y otros solo describen el sitio.
+**Use it in Blender.** Choose *File > Import > glTF 2.0* and open `abadia.glb`. Each piece is a named object inside its room. The file passes the Khronos glTF validator with no errors, but it has not been tested in Blender itself yet.
 
-## Qué es supuesto
+## What is in the repository
 
-- Biblioteca: solo tres pantallas se ven iluminadas (64, 72 y 73). En las otras 13 el suelo y los escalones salen de la rejilla del juego, y los muros bajos del borde y el material son supuestos. Llevan «(deducida)» en el nombre.
-- Claustro: las pantallas 35 y 36 no salen en las capturas. Están en «Cierre del claustro (deducido)».
-- Alturas bajo el scriptorium: el juego dibuja arcos y muros más altos que el hueco real entre plantas. Aquí se han rebajado para que no atraviesen el suelo de arriba.
-- No están todas las ventanas ni los objetos pequeños (jarras, candelabros sueltos).
-- Lo que queda detrás de los muros o fuera de cuadro.
+| File | Contents |
+| --- | --- |
+| `index.html` | The editor, in one self-contained file |
+| `abadia.glb` | The complete model, for Blender and other 3D tools |
+| `escena.json` | The original scene, which the editor can open |
+| `escena-13-estancias.json` | The previous version, with only the first 13 rooms |
+| `escena-separada.json` | The first version, with those rooms not yet joined |
+| `src/` | Source code and data for the editor |
+| `docs/` | The process document and its images |
+
+## Using the editor
+
+![The editor with a table selected in Severino's cell](docs/images/editor.jpg)
+
+The interface is in Spanish. These are the main controls:
+
+| Control | What it does |
+| --- | --- |
+| *Mover*, *Girar*, *Escalar* | Move, rotate or scale the selected piece |
+| *Imán* | Snap to half a cell and 15° |
+| *Añadir pieza* | Add a wall, floor, column, arch, railing, staircase, window, door, piece of furniture or monk |
+| *Ver el plano entero* | Show the whole abbey |
+| *Vista del juego* | Set the camera to the game's own view |
+| *Captura encima* | Lay the original screenshot over the model to compare them |
+| *Planta baja*, *Scriptorium*, *Biblioteca* | Show or hide each floor |
+| *Separar plantas* | Lift the floors apart to see inside (view only, the model stays joined) |
+| *Solo esta estancia* | Show only the selected room |
+| *Abrir*, *Guardar escena*, *Exportar GLB* | Open a scene, save it, or export it for Blender |
+
+| Key | Action |
+| --- | --- |
+| M / R / E | Move / rotate / scale |
+| Cmd or Ctrl + D | Duplicate |
+| Delete | Delete |
+| Cmd or Ctrl + Z | Undo (add Shift to redo) |
+| Esc | Deselect |
+
+When you select a room, the editor hides the floors above it and any tall neighbouring walls that would block the view. The full view shows only one group of monks, so that they are not repeated in every room.
+
+## Building the editor
+
+Install the two dependencies in a separate folder, then run the build script with that folder's path:
+
+```bash
+mkdir -p /tmp/abbey-build && npm install --prefix /tmp/abbey-build three@0.170.0 esbuild@0.24.0
+```
+
+```bash
+sh src/construir.sh /tmp/abbey-build
+```
+
+In `src/`, `estancias.mjs` holds the 13 rooms measured by hand, `plantas.json` the rooms generated from the screenshots, `piezas.mjs` the geometry of each kind of piece, and `editor.mjs` the interface.
+
+## What is assumed
+
+- **Library:** only three screens (64, 72 and 73) were seen fully lit. In the other 13, the floors and steps come from the game's height grid, while the low outer walls and the materials are assumed. Their names include *(deducida)*, "deduced".
+- **Cloister:** screens 35 and 36 do not appear in the screenshots. They are in the room called *Cierre del claustro (deducido)*.
+- **Heights under the scriptorium:** the game draws walls and arches taller than the real gap between floors. Here they are lowered so that they do not pierce the floor above.
+- **Small details:** some windows and small objects, such as jars and loose candlesticks, are missing. Some automatically fitted walls are uneven.
+- **Hidden parts:** anything behind a wall or outside the frame is a guess.
+
+## Credits and rights
+
+The game's height grid and screen layout were consulted through public reverse-engineering work: [antxiko/LaAbadiaDelCrimen-disassembly](https://github.com/antxiko/LaAbadiaDelCrimen-disassembly), VigasocoSDL and napo/abadia-atlas. Their code and files are not included here, but the floor heights and room positions in this model derive from that information.
+
+This is an unofficial fan project. The screenshots and textures embedded in `index.html`, `src/recursos.json`, `abadia.glb` and `docs/images/` come from the game and belong to their respective owners. This repository does not have a licence yet.
