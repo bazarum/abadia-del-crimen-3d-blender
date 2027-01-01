@@ -79,6 +79,6 @@ In `src/`, `estancias.mjs` holds the 13 rooms measured by hand, `plantas.json` t
 
 ## Credits and rights
 
-The game's height grid and screen layout were consulted through public reverse-engineering work: [antxiko/LaAbadiaDelCrimen-disassembly](https://github.com/antxiko/LaAbadiaDelCrimen-disassembly), VigasocoSDL and napo/abadia-atlas. Their code and files are not included here, but the floor heights and room positions in this model derive from that information.
+The game's height grid and screen layout were consulted through public reverse-engineering work: [antxiko/LaAbadiaDelCrimen-disassembly](https://github.com/antxiko/LaAbadiaDelCrimen-disassembly), [luzbel/VigasocoSDL](https://github.com/luzbel/VigasocoSDL) and [napo/abadia-atlas](https://github.com/napo/abadia-atlas) (AGPL-3.0). Their code and files are not included here, but the floor heights and room positions in this model derive from that information.
 
 This is an unofficial fan project. The screenshots and textures embedded in `index.html`, `src/recursos.json`, `abadia.glb` and `docs/images/` come from the game and belong to their respective owners. This repository does not have a licence yet.

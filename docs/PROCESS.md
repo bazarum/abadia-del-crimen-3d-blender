@@ -44,7 +44,7 @@ With that, each room was rotated and placed in a shared coordinate system. Dupli
 
 ## 3. Sorting the screenshots
 
-The full game came as 2,359 screenshots taken along a playthrough. They included repeated rooms, night scenes, characters in the way and transitions.
+The full game came as 2,359 screenshots of an automated playthrough: the `PartidaPerfecta` ("perfect game") test from [VigasocoSDL-AI](https://github.com/LaAbadIAdelCrimen/VigasocoSDL-AI). They included repeated rooms, night scenes, characters in the way and transitions.
 
 1. Each image was reduced to the game's native drawing area, 256 × 160 pixels.
 2. Similar images were grouped. Where there were several shots of a room, combining them removed or faded many of the moving characters.
