@@ -12,6 +12,8 @@ The model covers 93 game screens: 78 rebuilt from screenshots and 15 deduced. It
 
 **Edit it in the browser.** Download the repository and double-click `index.html`. It works offline and saves your changes in the browser.
 
+**Walk through it.** Double-click `recorrido.html` and press *Andar* to see the abbey through William's eyes.
+
 **Use it in Blender.** Choose *File > Import > glTF 2.0* and open `abadia.glb`. Each piece is a named object inside its room. The file passes the Khronos glTF validator with no errors, but it has not been tested in Blender itself yet.
 
 ## What is in the repository
@@ -19,11 +21,12 @@ The model covers 93 game screens: 78 rebuilt from screenshots and 15 deduced. It
 | File | Contents |
 | --- | --- |
 | `index.html` | The editor, in one self-contained file |
+| `recorrido.html` | The first-person walk, also in one self-contained file |
 | `abadia.glb` | The complete model, for Blender and other 3D tools |
 | `escena.json` | The original scene, which the editor can open |
 | `escena-13-estancias.json` | The previous version, with only the first 13 rooms |
 | `escena-separada.json` | The first version, with those rooms not yet joined |
-| `src/` | Source code and data for the editor |
+| `src/` | Source code and data for the editor and the walk |
 | `docs/` | The process document and its images |
 
 ## Using the editor
@@ -55,7 +58,15 @@ The interface is in Spanish. These are the main controls:
 
 When you select a room, the editor hides the floors above it and any tall neighbouring walls that would block the view. The full view shows only one group of monks, so that they are not repeated in every room.
 
-## Building the editor
+## Walking through the abbey
+
+`recorrido.html` offers six scenes, from the arrival at the gate to the library labyrinth by lamplight. Drag to look around. When there is a screenshot of the room, it appears in the corner for comparison.
+
+The routes replay the steps and turns of `PartidaPerfecta` ("perfect game"), an automated playthrough from [VigasocoSDL-AI](https://github.com/LaAbadIAdelCrimen/VigasocoSDL-AI), using the game's movement rules on this model. Five scenes end on the exact cell recorded in the playthrough, and the second ends one cell away. The first scene needed four adjustments of one cell, because its rooms were measured by hand.
+
+Some things change only in the walk: doors and monks on the route are removed, and openings are cut in the floors above the tower stairs.
+
+## Building the editor and the walk
 
 Install the two dependencies in a separate folder, then run the build script with that folder's path:
 
@@ -67,7 +78,7 @@ mkdir -p /tmp/abbey-build && npm install --prefix /tmp/abbey-build three@0.170.0
 sh src/construir.sh /tmp/abbey-build
 ```
 
-In `src/`, `estancias.mjs` holds the 13 rooms measured by hand, `plantas.json` the rooms generated from the screenshots, `piezas.mjs` the geometry of each kind of piece, and `editor.mjs` the interface.
+In `src/`, `estancias.mjs` holds the 13 rooms measured by hand, `plantas.json` the rooms generated from the screenshots, `piezas.mjs` the geometry of each kind of piece, and `editor.mjs` the editor's interface. `recorrido.mjs` is the walk and `ruta.json` its routes.
 
 ## What is assumed
 
@@ -79,6 +90,6 @@ In `src/`, `estancias.mjs` holds the 13 rooms measured by hand, `plantas.json` t
 
 ## Credits and rights
 
-The game's height grid and screen layout were consulted through public reverse-engineering work: [antxiko/LaAbadiaDelCrimen-disassembly](https://github.com/antxiko/LaAbadiaDelCrimen-disassembly), [luzbel/VigasocoSDL](https://github.com/luzbel/VigasocoSDL) and [napo/abadia-atlas](https://github.com/napo/abadia-atlas) (AGPL-3.0). Their code and files are not included here, but the floor heights and room positions in this model derive from that information.
+The game's height grid and screen layout were consulted through public reverse-engineering work: [antxiko/LaAbadiaDelCrimen-disassembly](https://github.com/antxiko/LaAbadiaDelCrimen-disassembly), [luzbel/VigasocoSDL](https://github.com/luzbel/VigasocoSDL) and [napo/abadia-atlas](https://github.com/napo/abadia-atlas) (AGPL-3.0). Their code and files are not included here, but the floor heights and room positions in this model derive from that information. The routes in `src/ruta.json` derive from the playthrough in [LaAbadIAdelCrimen/VigasocoSDL-AI](https://github.com/LaAbadIAdelCrimen/VigasocoSDL-AI), which does not state a licence.
 
-This is an unofficial fan project. The screenshots and textures embedded in `index.html`, `src/recursos.json`, `abadia.glb` and `docs/images/` come from the game and belong to their respective owners. This repository does not have a licence yet.
+This is an unofficial fan project. The screenshots and textures embedded in `index.html`, `recorrido.html`, `src/recursos.json`, `abadia.glb` and `docs/images/` come from the game and belong to their respective owners. This repository does not have a licence yet.
